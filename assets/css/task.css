@@ -1,0 +1,39 @@
+#container-tasks{
+    display:flex;
+    gap:10px;
+    flex-direction:column;
+    overflow-y:auto;
+    contain:content;
+    padding-top:10px;
+    align-items:flex-start; /* aligne les éléments à gauche (axe transversal) */
+}
+.child-task{
+    display:flex;
+    /* gap:10px; */
+    padding:0px;
+    border:1px solid var(--main-color);
+    border-radius:var(--border-radius-element);
+    justify-content:space-between;
+    align-items:center;
+    width:100%;
+    padding-left:10px;
+    padding-right: 10px;
+}& div{
+    display: flex;
+    gap:10px;
+    width:85%;
+    align-items:center;
+}& p{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width:100%;
+}& img{
+    width:24px;
+    height:24px;
+}
+#container-tasks input{
+    width:18px;
+    height:18px;
+    accent-color: var(--main-color);
+}

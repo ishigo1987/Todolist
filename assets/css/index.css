@@ -1,0 +1,39 @@
+@import url("utils.css");
+@import url("task.css");
+:root{
+    --main-color:#494949;
+    --padding-lr:10px;
+    --font:"Montserrat", sans-serif;
+    --border-radius-element:7px;
+}
+*{
+    box-sizing: border-box;
+}
+html,body{
+    padding:0;
+    padding-left:var(--padding-lr);
+    padding-right:var(--padding-lr);
+    margin:0;
+    font-family: var(--font);
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+@media screen and (max-width: 767px){
+     header{
+         margin-top:40px;
+     }
+     #container-add-task{
+        width:100%;
+        display:flex;
+        gap:10px;
+     }& input{
+        width:85%;
+        outline:none;
+        border:none;
+        border-bottom:1px solid var(--main-color);
+        font-family:var(--font);
+     }
+     #message{
+        font-size:0.85rem;
+     }
+}
